@@ -19,7 +19,10 @@ A simple implementation of the `cat` command in Python.
 
 ### Virtual Environment
 
-This project uses a virtual environment named `venv`. To activate it, use the following commands:
+You need to configure an `venv`(virtual enviornment) to run these python projects.So run this command to make an venv called `venv`.
+```bash
+python3 -m venv venv
+```
 
 **On macOS and Linux:**
 
